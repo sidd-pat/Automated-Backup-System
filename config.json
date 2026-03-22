@@ -1,0 +1,11 @@
+{
+    "source_directories": [
+        "C:\\Users\\siddh\\Desktop\\Coding\\Projects\\Automated Backup System\\1",
+        "C:\\Users\\siddh\\Desktop\\Coding\\Projects\\Automated Backup System\\2"
+    ],
+    "backup_destination": "C:\\Users\\siddh\\Desktop\\Coding\\Projects\\Automated Backup System\\3",
+    "schedule_time": "12:22",
+    "retention_days": 30,
+    "max_retries": 3,
+    "retry_delay_seconds": 5
+}
